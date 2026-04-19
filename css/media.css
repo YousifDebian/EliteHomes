@@ -7,10 +7,213 @@
     .testimonials .content .carousel > button{
         display: none;
     }
+    .my-nav .dropdown-menu .pop-location {
+        width: 100% !important;
+        display: block !important;
+        margin-bottom: 0.5rem;
+    }
+
+    .my-nav .dropdown-menu .popular-img,
+    .my-nav .dropdown-menu .popular-img img {
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+
+    .my-nav .dropdown-menu .buying-card,
+    .my-nav .dropdown-menu .investment-card,
+    .my-nav .dropdown-menu .market-card {
+        display: block !important;
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
 }
 
 /* md */
-@media screen and (max-width: 768px) {}
+@media screen and (max-width: 768px) {
+    .my-nav .dropdown-menu {
+        width: 100% !important;
+        height: auto !important;
+        position: static !important;
+        left: 0 !important;
+        transform: none !important;
+        padding: 0.5rem 0.75rem;
+        box-shadow: none;
+        background: #fafafa;
+        border-top: 1px solid #f0f0f0;
+    }
+
+    .my-nav .dropdown-menu .row {
+        min-height: unset !important;
+        flex-direction: column !important;
+        gap: 1.5rem;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3 {
+        width: 100% !important;
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:first-child {
+        display: flex !important;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: flex-start;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:first-child h3 {
+        width: 100%;
+        flex: 0 0 100%;
+        font-size: 1rem !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:first-child .feature-prop {
+        flex: 1 1 calc(50% - 8px) !important;
+        min-width: 0;
+        padding: 0.5rem !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:first-child .card-img {
+        max-width: 3rem !important;
+        height: 3rem !important;
+        flex-shrink: 0;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:first-child h4 {
+        font-size: 0.85rem !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:first-child p {
+        font-size: 0.75rem !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:nth-child(2) h5 {
+        font-size: 1rem !important;
+    }
+
+    .my-nav .dropdown-menu .prop-type {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .my-nav .dropdown-menu .prop-type a {
+        font-size: 0.9rem !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:nth-child(3) {
+        display: flex !important;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:nth-child(3) h5 {
+        width: 100%;
+        font-size: 1rem !important;
+    }
+
+    .my-nav .dropdown-menu .pop-location {
+        flex: 1 1 calc(33.33% - 6px) !important;
+        min-width: 0 !important;
+        width: auto !important;
+        margin-bottom: 0 !important;
+    }
+
+    .my-nav .dropdown-menu .popular-img,
+    .my-nav .dropdown-menu .popular-img img {
+        max-width: 100% !important;
+        width: 100% !important;
+        height: 4.5rem;
+    }
+
+    .my-nav .dropdown-menu .pop-location h6 {
+        font-size: 0.8rem !important;
+    }
+
+    .my-nav .dropdown-menu .pop-location small {
+        font-size: 0.7rem !important;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:last-child {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+        align-items: start;
+    }
+
+    .my-nav .dropdown-menu .col-lg-3:last-child h5 {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+        font-size: 1rem !important;
+    }
+
+    .my-nav .dropdown-menu .buying-card,
+    .my-nav .dropdown-menu .investment-card,
+    .my-nav .dropdown-menu .market-card {
+        margin-bottom: 0 !important;
+        width: 100% !important;
+    }
+
+    .my-nav .dropdown-menu .resources p {
+        font-size: 0.78rem !important;
+        line-height: 1.4;
+        margin-bottom: 0.5rem !important;
+    }
+
+    .my-nav .dropdown-menu .resources h4 {
+        font-size: 0.85rem !important;
+    }
+
+    .my-nav .dropdown-menu .resources {
+        padding: 0.6rem !important;
+    }
+
+    .my-nav .dropdown-menu .resources-icon {
+        width: 1.8rem !important;
+        height: 1.8rem !important;
+    }
+
+    .my-nav .dropdown-menu .content {
+        font-size: 0.78rem !important;
+    }
+
+    .my-nav .navbar-nav .nav-item {
+        margin: 0;
+        padding: 0.25rem 0;
+    }
+
+    .my-nav .navbar-nav .nav-item .nav-link {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }
+
+    .my-nav .navbar-nav .nav-item .nav-link.active {
+        color: #4F5663 !important;
+        background-color: transparent !important;
+        border-radius: 0 !important;
+    }
+
+    .my-nav .navbar-nav .nav-item .nav-link:hover,
+    .my-nav .navbar-nav .nav-item .nav-link.active:hover {
+        background-color: #f9f5ff;
+        border-radius: 8px;
+        color: var(--main-color) !important;
+    }
+
+    .my-nav .navbar-nav .nav-item.dropdown.show>.nav-link {
+        background-color: transparent !important;
+        border-radius: 0 !important;
+    }
+
+    .my-nav .nav-link::before {
+        display: none;
+    }
+
+    .navbar-collapse {
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+}
 
 /* lg */
 @media screen and (max-width: 992px) {
@@ -25,6 +228,7 @@
     .testimonials .content .carousel-inner {
         max-width: 528px;
     }
+    
     .contact .big-top,
     .contact .small-top,
     .contact .big-bottom,
@@ -54,7 +258,6 @@
     }
     section .footer .upper{
         flex-direction: column;
-        background-color: blue;
     }
 }
 
